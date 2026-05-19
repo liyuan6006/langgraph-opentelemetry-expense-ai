@@ -1,0 +1,25 @@
+venv/
+.env
+__pycache__/
+*.pyc
+node_modules/
+dist/
+build/
+.vscode/
+.idea/
+
+# Python
+*.pyo
+*.pyd
+
+# Logs
+*.log
+
+# Mac
+.DS_Store
+
+# OpenTelemetry temp files
+*.db
+
+# Docker
+*.tar
